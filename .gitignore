@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.claude
+next-env.d.ts
+*.tsbuildinfo
+.env*
+
+# Resumes contain a phone number, keep them out of the repo
+*.pdf
