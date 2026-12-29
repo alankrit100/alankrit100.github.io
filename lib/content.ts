@@ -6,7 +6,7 @@ export const site = {
   email: "alankritbajoria100@gmail.com",
   linkedin: "https://www.linkedin.com/in/alankrit-bajoria-03a2ba416/",
   github: "https://github.com/alankrit100",
-  title: "Alankrit S Bajoria | Engineer and startup operator",
+  title: "Hi, I’m Alankrit!",
   description:
     "Alankrit S Bajoria builds software, sells it and runs the operations behind it. See the products, campaigns and startups he has worked on from MIT Manipal.",
 };
